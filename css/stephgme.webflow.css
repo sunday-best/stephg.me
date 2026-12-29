@@ -1,3 +1,9 @@
+:root {
+  --site-accent: #6f77ef;
+  --site-ink: #121326;
+  --site-corner: 0.375rem;
+}
+
 .w-layout-grid {
   display: -ms-grid;
   display: grid;
@@ -91,7 +97,7 @@
 
 body {
   font-family: 'Avenir Next', sans-serif;
-  color: #6f77ef;
+  color: var(--site-accent);
   font-size: 1rem;
   line-height: 1.5;
 }
@@ -149,7 +155,7 @@ p {
 }
 
 a {
-  border-color: #121326;
+  border-color: var(--site-ink);
   color: #121326;
   text-decoration: underline;
 }
@@ -2017,7 +2023,7 @@ figcaption {
   border-style: solid;
   border-width: 0.25rem;
   border-color: #6f77ef;
-  border-radius: 0.375rem;
+  border-radius: var(--site-corner);
   background-color: #6f77ef;
   color: #fff;
   font-size: 1.25rem;
